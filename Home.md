@@ -1,4 +1,4 @@
-# Welcome to the FinalExam wiki!
+## Welcome to the FinalExam wiki!
 
 ### About Me
 * 62070120 Piyaparn Sukmakanan
