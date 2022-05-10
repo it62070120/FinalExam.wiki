@@ -14,13 +14,13 @@
 ## UI Flow
 
 ## Technical
-### Frontend
+* ### Frontend
 ![Frontend](https://github.com/it62070120/FinalExam/blob/4c4f1ec86940af635908b59833bfde8d382eb567/wiki/technical_frontend.png)
 
-### Backend
+* ### Backend
 ![Backend](https://github.com/it62070120/FinalExam/blob/4c4f1ec86940af635908b59833bfde8d382eb567/wiki/technical_backend.png)
 
-### Database
+* ### Database
 ![Database](https://github.com/it62070120/FinalExam/blob/4c4f1ec86940af635908b59833bfde8d382eb567/wiki/technical_database.png)
 
 ## Acceptance Test
